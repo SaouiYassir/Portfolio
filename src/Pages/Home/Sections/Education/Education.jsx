@@ -3,24 +3,31 @@ import './Education.css'
 
 const CURSUS = [
   {
-    year: '2025 — 2026',
-    title: 'DEUG in Computer Science — Second Year',
-    place: 'Faculté des Sciences Semlalia, Marrakech',
-    desc: 'Advanced coursework in algorithms, data structures, operating systems, databases, and software engineering.',
+    year: "2026 — Present", // ou "2026 — 2027" selon ta préférence
+    title: "Bachelor of Excellence in Software Engineering — Third Year",
+    place: "Faculty of Sciences, Agadir (FSA)",
+    desc: "Specializing in software architecture, full-stack development, distributed systems, and agile project management.",
   },
   {
-    year: '2024 — 2025',
-    title: 'L1 Informatique',
-    place: 'Faculté des Sciences Semlalia, Marrakech',
-    desc: 'Built foundations in programming, discrete mathematics, computer architecture, and web development.',
+    year: "2025 — 2026",
+    title: "DEUG in Computer Science — Second Year",
+    place: "Faculty of Sciences Semlalia, Marrakech (FSSM)",
+    desc: "Completed core coursework in algorithms, data structures, operating systems, databases, and object-oriented programming.",
   },
   {
-    year: '2023 — 2024',
-    title: 'Baccalauréat',
-    place: 'Wahat Ezzaitoune 2',
-    desc: 'Developed a strong foundation in mathematics, physics, logical reasoning, and problem-solving.',
-  }
-]
+    year: "2024 — 2025",
+    title:
+      "First Year University — MIP (Mathematics, Computer Science, Physics)",
+    place: "Faculty of Sciences Semlalia, Marrakech (FSSM)",
+    desc: "Built strong analytical foundations in calculus, linear algebra, physics, and introductory programming.",
+  },
+  {
+    year: "2023 — 2024",
+    title: "High School Diploma (Baccalauréat)",
+    place: "Wahat Ezzaitoune 2",
+    desc: "Developed a strong foundation in mathematics, physics, logical reasoning, and problem-solving.",
+  },
+];
 
 function Education() {
   return (

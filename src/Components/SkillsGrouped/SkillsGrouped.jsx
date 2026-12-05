@@ -3,19 +3,23 @@ import './SkillsGrouped.css'
 
 const GROUPS = [
   {
-    label: 'Core',
-    skills: ['React', 'JavaScript', 'Node.js', 'TypeScript', 'CSS3', 'Vite'],
+    label: "Core",
+    skills: ["React", "JavaScript", "Node.js", "TypeScript", "CSS3", "Vite"],
   },
   {
-    label: 'Tooling',
-    skills: ['Git & GitHub', 'Vercel', 'React Router', 'EmailJS'],
+    label: "Languages",
+    skills: ["Python", "C", "C++"],
   },
   {
-    label: 'Currently learning',
-    skills: ['PHP', 'SQL', 'Express.js'],
+    label: "Tooling",
+    skills: ["Git & GitHub", "Vercel", "React Router", "EmailJS"],
+  },
+  {
+    label: "Currently learning",
+    skills: ["PHP", "SQL", "Express.js"],
     accent: true,
   },
-]
+];
 
 function SkillsGrouped() {
   return (
