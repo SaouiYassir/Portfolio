@@ -8,7 +8,7 @@ function About() {
         <>
             <SEO
                 title="About"
-                description="Computer science student at Faculté des Sciences Semlalia and freelance frontend developer — the story behind the code, and how one client project evolved from prototype to production."
+                description="Software Engineering student at Faculté des Sciences Agadir and freelance full-stack developer — the story behind the code, and how one client project evolved from prototype to production."
                 path="/about"
             />
             <main>

@@ -4,7 +4,7 @@ import './SkillsGrouped.css'
 const GROUPS = [
   {
     label: "Core",
-    skills: ["React", "JavaScript", "Node.js", "TypeScript", "CSS3", "Vite"],
+    skills: ["React", "JavaScript", "Node.js", "Laravel", "MySQL", "TypeScript", "CSS3", "Vite"],
   },
   {
     label: "Languages",
@@ -12,11 +12,11 @@ const GROUPS = [
   },
   {
     label: "Tooling",
-    skills: ["Git & GitHub", "Vercel", "React Router", "EmailJS"],
+    skills: ["Git & GitHub", "Vercel", "React Router", "Docker", "EmailJS"],
   },
   {
     label: "Currently learning",
-    skills: ["PHP", "SQL", "Express.js"],
+    skills: ["SQL", "Express.js"],
     accent: true,
   },
 ];
