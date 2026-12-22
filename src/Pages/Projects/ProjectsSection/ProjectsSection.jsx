@@ -3,7 +3,7 @@ import { PROJECTS } from '../../../Data/Projects'
 import './ProjectsSection.css'
 
 const data = [
-  {label: "academic", num: 3},
+  {label: "academic", num: 4},
   {label: "personal", num: 2},
   {label: "freelance", num: 0}
 ];

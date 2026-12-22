@@ -1,5 +1,56 @@
 export const PROJECTS = [
   {
+    slug: "darnqach",
+    title: "Dar Nqach",
+    pitch:
+      "A WordPress and WooCommerce store for Moroccan-inspired decor, featuring product categories, individual product pages, a blog, and SEO configuration with Rank Math.",
+
+    tags: [
+      "WordPress",
+      "WooCommerce",
+      "Elementor",
+      "Astra",
+      "Rank Math SEO",
+      "E-Commerce",
+      "SEO",
+    ],
+
+    liveUrl: null,
+    repoUrl: null,
+    featured: true,
+
+    brief:
+      "Dar Nqach is an e-commerce project focused on Moroccan-inspired decorative objects. The goal was to bring the shop, product catalog, editorial content, and decor inspiration together in one WordPress website.",
+
+    build: [
+      {
+        title: "Setting up the WordPress and WooCommerce store",
+        desc: "Built the site on WordPress with WooCommerce, using the Astra theme and Elementor. Organized the main pages around the shop, customer journey, blog, and decor inspiration section.",
+      },
+      {
+        title: "Structuring the product catalog",
+        desc: "Created product pages and grouped the published products into categories, giving visitors clear ways to explore the decor collection. The store uses Moroccan dirhams (MAD) for its pricing.",
+      },
+      {
+        title: "Configuring SEO with Rank Math",
+        desc: "Configured Rank Math for search appearance, including SEO titles and meta descriptions for published content, canonical URLs, indexation settings, and XML sitemaps.",
+      },
+      {
+        title: "Connecting editorial content and inspiration",
+        desc: "Included a blog and a dedicated decor inspiration page alongside the shop, extending the site beyond product listings and creating additional paths for visitors to explore.",
+      },
+    ],
+
+    gallery: [
+      "/Gallery/darnqach1.png",
+      "/Gallery/darnqach2.png",
+      "/Gallery/darnqach3.png",
+    ],
+
+    outcome:
+      "Delivered a WordPress and WooCommerce storefront for Moroccan-inspired decor, bringing together product categories, product pages, blog content, and a decor inspiration section. The project also includes a Rank Math SEO setup with configured metadata and XML sitemaps.",
+  },
+  {
     slug: "assurvexa",
     title: "Assurvexa",
     pitch:
@@ -194,15 +245,15 @@ export const PROJECTS = [
   },
 ];
 
-export const getProjectBySlug = (slug) => PROJECTS.find((p) => p.slug === slug)
+export const getProjectBySlug = (slug) => PROJECTS.find((p) => p.slug === slug);
 
-export const getProjectLink = (project) => `/projects/${project.slug}`
+export const getProjectLink = (project) => `/projects/${project.slug}`;
 
 export const getFeaturedProjects = (limit = 3) =>
-  PROJECTS.filter((p) => p.featured).slice(0, limit)
+  PROJECTS.filter((p) => p.featured).slice(0, limit);
 
 export const getNextProject = (currentSlug) => {
-  const i = PROJECTS.findIndex((p) => p.slug === currentSlug)
-  if (i === -1) return PROJECTS[0]
-  return PROJECTS[(i + 1) % PROJECTS.length]
-}
+  const i = PROJECTS.findIndex((p) => p.slug === currentSlug);
+  if (i === -1) return PROJECTS[0];
+  return PROJECTS[(i + 1) % PROJECTS.length];
+};
